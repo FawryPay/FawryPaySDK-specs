@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'FawryPaySDK'
-  s.version          = '2.0.17'
+  s.version          = '2.0.18'
   s.summary          = 'FawryPaySDK is an online payment form Fawry.'
 
   s.description      = <<-DESC
@@ -18,16 +18,13 @@ Pod::Spec.new do |s|
   s.author           = { 'mark' => 'mark.hanna@fawry.com' }
 
   s.swift_version = '5.0'
-  s.ios.deployment_target  = '11.0'
+  s.ios.deployment_target  = '15.0'
 
   s.source           = { :git => 'https://github.com/FawryPay/FawryPaySDK.git', :tag => s.version.to_s }
 
   s.vendored_frameworks = 'FawryPaySDK.xcframework'
   
   s.requires_arc = true
-
-  s.pod_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64' }
-  s.user_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64' }
 
   s.dependency 'Alamofire', '~> 5.10.2'
   # s.dependency 'SDWebImage', '~> 5.21.0'
